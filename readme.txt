@@ -1,6 +1,5 @@
 ================================================================================
 4-LAYER ARDUINO UNO-STYLE PCB DESIGN (ATmega328P-A)
-Mastering KiCad - Non-Graded Optional Project
 ================================================================================
 
 1. PROJECT OVERVIEW
@@ -15,13 +14,13 @@ The workflow covers all required stages:
 - Electrical Rules Check (ERC)
 - 4-layer board stackup configuration, design constraints, and net classes
 - Component placement, signal routing, internal ground/power planes, and DRC
-- Generation of manufacturing outputs (Gerber, BoM, and Schematic PDF)
+- Generation of manufacturing outputs (Gerber and Schematic)
 
 
 2. DESIGN DOCUMENTATION & SCREENSHOT DESCRIPTIONS
 --------------------------------------------------------------------------------
 
-[A] Hierarchical Schematic (arduinouno.pdf)
+[A] Hierarchical Schematic (arduinouno)
 The schematic is organized into a root sheet linking three modular hierarchical
 sub-sheets for clarity and maintainability:
 - circuit_alim: Handles the power supply stage, taking a +9V DC input (J1)
@@ -82,8 +81,7 @@ confirming readiness for fabrication output generation.
 
 3. PROJECT DIRECTORY STRUCTURE
 --------------------------------------------------------------------------------
-/fab
+/main
   ├── /gerber      -> Zipped Gerber and drill files ready for manufacturing
-  ├── /BoM         -> Bill of Materials
   └── /schematics  -> Exported PDF of the complete hierarchical schematic
 /ReadMe.txt        -> Project documentation and screenshot descriptions
