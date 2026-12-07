@@ -83,5 +83,5 @@ confirming readiness for fabrication output generation.
 --------------------------------------------------------------------------------
 /main
   ├── /gerber      -> Zipped Gerber and drill files ready for manufacturing
-  └── /schematics  -> Exported PDF of the complete hierarchical schematic
-/ReadMe.txt        -> Project documentation and screenshot descriptions
+  ├── /schematics  -> Exported PDF of the complete hierarchical schematic
+  └── ReadMe.txt   -> Project documentation and screenshot descriptions
